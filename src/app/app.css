@@ -1,0 +1,17 @@
+:host {
+  display: block;
+}
+
+.brand-name {
+  padding: 10px 20px 4px 20px;
+}
+
+.brand-logo {
+  height: 40px;
+  display: block;
+}
+
+.content {
+  padding: 0 20px 20px 20px;
+  margin: 0;
+}
