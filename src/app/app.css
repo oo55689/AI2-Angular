@@ -1,0 +1,27 @@
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+header {
+  background: #303f8c;
+  color: white;
+  padding: 22px 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.content {
+  min-height: 450px;
+  padding: 25px;
+}
+
+footer {
+  background: #00864d;
+  color: white;
+  padding: 12px 25px;
+}

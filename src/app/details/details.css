@@ -1,0 +1,40 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #303f8c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.person-card {
+  background: white;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  max-width: 420px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.person-card h2 {
+  margin: 0 0 15px;
+  color: #303f8c;
+}
+
+.person-card h3 {
+  color: #303f8c;
+  margin: 20px 0 10px;
+}
+
+.person-info {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 5px;
+}
+
+.person-info p {
+  margin: 6px 0;
+}
+
+.error {
+  color: #cc0000;
+}

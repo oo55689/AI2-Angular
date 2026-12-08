@@ -1,0 +1,46 @@
+h2 {
+  color: #303f8c;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #303f8c;
+  margin: 20px 0 15px;
+}
+
+form {
+  max-width: 550px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 15px;
+}
+
+label {
+  width: 120px;
+  font-weight: bold;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+}
+
+button {
+  background: #303f8c;
+  color: white;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #202c68;
+}
